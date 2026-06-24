@@ -144,15 +144,18 @@ Both models evaluated on the identical locked test set (24 examples: 12 `reactio
 
 ![Fine-tuned confusion matrix](./confusion_matrix.png)
 
-Every true class is predicted `reaction`. There is no diagonal structure — the model never predicts
-`analysis` or `hot_take` at all. Macro-F1 of 0.22 is what "always guess the majority class" looks like.
+Confusion matrix as text (rows = true label, columns = predicted label):
 
-```
-            pred: analysis  hot_take  reaction
-true analysis        0         0         2
-true hot_take        0         0        10
-true reaction        0         0        12
-```
+| True ↓ \ Predicted → | `analysis` | `hot_take` | `reaction` | Row total |
+|---|---:|---:|---:|---:|
+| **`analysis`** | 0 | 0 | **2** | 2 |
+| **`hot_take`** | 0 | 0 | **10** | 10 |
+| **`reaction`** | 0 | 0 | **12** | 12 |
+| **Col total** | 0 | 0 | 24 | 24 |
+
+Every true class is predicted `reaction`. There is no diagonal structure — the model never predicts
+`analysis` or `hot_take` at all, and the entire prediction mass sits in one column. Macro-F1 of 0.22 is
+what "always guess the majority class" looks like.
 
 ### Three wrong predictions, analyzed
 
@@ -181,6 +184,57 @@ All fine-tuned errors share one cause (majority-class collapse); these three sho
 **The confidence tell:** every wrong prediction sits at **~0.36–0.38 confidence** — barely above the 0.333
 you'd get from random guessing across three classes. The model isn't *confidently wrong*; it has learned
 almost nothing and is defaulting to the most frequent label with near-uniform uncertainty.
+
+### Error pattern analysis (AI-assisted)
+
+I pasted all 12 misclassified test examples into an LLM (Claude) and asked it to surface common themes, then
+verified each against the confusion matrix and the comments themselves:
+
+- ✅ **Single directional confusion — everything → `reaction`.** Confirmed in the matrix: 100% of errors are
+  `analysis`→`reaction` (2/2) and `hot_take`→`reaction` (10/10). There is *not one* `analysis`↔`hot_take`
+  confusion.
+- ✅ **The unlearned boundary is "argument/opinion vs. feeling."** Confirmed: both classes that require reading
+  content/structure (`analysis`, `hot_take`) collapse into the affect class.
+- ⚠️ **Discarded — "it confuses sarcastic or short posts."** The LLM also proposed length/sarcasm as drivers.
+  I checked and rejected this: long, non-sarcastic, structured comments (e.g., the multi-sentence Giannis-health
+  argument, `id 137`) are misclassified *identically* to one-liners ("Luka got traded for less"). Post features
+  don't drive the errors — the model applies one global rule regardless of input, so reporting a "sarcasm/length"
+  pattern would have been a false finding.
+
+### Diagnosis (the guiding questions)
+
+- **Which labels are confused?** One direction only: `analysis`→`reaction` and `hot_take`→`reaction`. No
+  `analysis`↔`hot_take` confusion at all.
+- **Why is that boundary hard?** It isn't intrinsically hard — it was never *learned*. With 8 `analysis` and 46
+  `hot_take` training examples against 55 `reaction`, the model never had enough minority-class signal to form a
+  decision boundary.
+- **Labeling problem or data problem?** **Data.** The flagged hard cases show labels were applied consistently to
+  the §3 rules, and the model fails uniformly regardless of label cleanliness (it misses the textbook `analysis`
+  at `id 24` exactly as it misses borderline cases). This is training-data volume + class imbalance, not
+  annotation inconsistency.
+- **What would fix it?** More `analysis`/`hot_take` examples toward a ≥20% balance and ≥200 total; a class-weighted
+  loss to stop the majority-class collapse; and more epochs once there is a real signal to learn.
+
+### Sample Classifications
+
+Test comments run through the fine-tuned model (raw model output). The model assigns `reaction` to every input,
+so its confidence hovers just above the 0.33 random-chance floor for three classes:
+
+| # | Comment (truncated) | True | Predicted | Confidence | Correct? |
+|---|---|---|---|---:|:--:|
+| 1 | "For comparison, no team has won a championship with a star over 7'2"… only one guy over 7'2" was even a rotation player on a championship team." | `analysis` | `reaction` | 0.36 | ✗ |
+| 2 | "I think Giannis is still elite when he's healthy… whether the Heat are adequately built around a healthy Giannis." | `analysis` | `reaction` | 0.36 | ✗ |
+| 3 | "This is a huge haul from Miami for a not super clear fit in Miami with Giannis" | `hot_take` | `reaction` | 0.37 | ✗ |
+| 4 | "Luka got traded for less" | `hot_take` | `reaction` | 0.38 | ✗ |
+| 5 | "That's a good haul for Milwaukee" | `hot_take` | `reaction` | 0.36 | ✗ |
+
+**A correctly-predicted example:** because the model predicts `reaction` for *every* input, all 12 `reaction`
+test comments are classified correctly. For a hype comment like *"ITS FINALLY OVER"*, the prediction `reaction`
+is genuinely reasonable — it is pure emotional response with no argument, exactly what `reaction` denotes. But
+this is "right for the wrong reason": the model's correct predictions and its 12 errors come from the *same*
+single behavior (always output the majority class), not from recognizing emotional content. *(Exact per-example
+confidences are available in the notebook via the `ft_probs` array printed in Section 4; the correct `reaction`
+predictions fall in the same low ~0.36–0.50 band as the errors above.)*
 
 ### What the model learned vs. what I intended
 
@@ -220,6 +274,19 @@ fine-tuning failed on this dataset, and the diagnosis is data volume + class imb
 
 ---
 
+## Spec reflection
+
+- **One way the spec guided the work.** `planning.md`'s §3 decision rules (load-bearing vs. decorative evidence;
+  arguing vs. asserting vs. feeling) gave me a repeatable procedure for the 25 borderline cases — without them,
+  the `analysis`↔`hot_take` calls would have been arbitrary and the labels far noisier. The pre-registered metrics
+  in §5 (macro-F1 + per-class, *not* accuracy alone) also paid off immediately: they let me recognize the
+  majority-class collapse instead of being fooled by the headline 0.50 accuracy.
+- **One way the implementation diverged.** §4 committed to **≥200 examples with ≥20% per label**, with a plan to
+  "targeted-collect" more `analysis` if it came up short. In practice I stopped at **156 with `analysis` at 7%**,
+  because genuine evidence-backed `analysis` is far rarer on r/nba than the plan assumed, and I chose not to
+  fabricate or pad it. This divergence is the direct cause of the model's failure — which, ironically, made the
+  project's core lesson (data quality and balance matter more than the training pipeline) concrete and measurable.
+
 ## What I'd do differently
 
 1. **Fix the imbalance, not the hyperparameters.** The single highest-leverage change is more `analysis`
@@ -237,8 +304,11 @@ fine-tuning failed on this dataset, and the diagnosis is data volume + class imb
 - **M1** — community + 3-label taxonomy chosen (r/nba).
 - **M2** — `planning.md` spec + `label_stress_test.md`.
 - **M3** — 156 labeled comments in `data/takemeter_dataset.csv` (**under the 200 target — disclosed above**).
-- **M4** — DistilBERT fine-tuned on Colab; `confusion_matrix.png`, `evaluation_results.json` exported.
-- **M5** — Groq zero-shot baseline + this evaluation report.
+- **M4** — data loaded/split (notebook Sections 1–2) + Groq zero-shot baseline (Section 5).
+- **M5** — DistilBERT fine-tuned + test-set evaluation + comparison (Sections 3, 4, 6); `confusion_matrix.png`
+  and `evaluation_results.json` exported. Regression diagnosed (class imbalance) before write-up.
+- **M6** — this evaluation report: confusion matrix as a table, AI-assisted error-pattern analysis,
+  3 analyzed errors, sample classifications, captured-vs-intended and spec reflections, AI-usage disclosure.
 
 ---
 
@@ -256,18 +326,32 @@ fine-tuning failed on this dataset, and the diagnosis is data volume + class imb
 
 ## AI usage
 
-Per the `planning.md` §7 plan:
+This project used AI assistance (Claude). Per the `planning.md` §7 plan, each instance is disclosed below as
+**what I directed / what it produced / what I changed or overrode.**
 
-- **Label stress-testing (done):** synthetic boundary comments generated to pressure-test the definitions
-  before annotating — see `label_stress_test.md`. No changes to the label set were needed.
-- **Annotation assistance (done, disclosed):** **all 156 comments were pre-labeled by an LLM (Claude)** using
-  the `planning.md` definitions; `prelabeled_by_llm=true` and `llm_suggested_label` record this for every row.
-  The author reviewed the labels with focused attention on the 25 `HARD:`-flagged borderline cases. Because the
-  author largely accepted the LLM's suggestions, this dataset should be understood as **LLM-labeled with human
-  review**, not independent human annotation — a limitation for any inter-annotator-reliability claims.
-- **Failure analysis (done):** the LLM proposed the "majority-class collapse" and "baseline under-detects
-  `hot_take`" patterns; both were **verified against the actual confusion matrix and per-class report** before
-  being written up here.
+**1. Label stress-testing (before annotation).**
+- *Directed:* generate boundary comments engineered to sit between `analysis`/`hot_take` and `hot_take`/`reaction`.
+- *Produced:* 10 synthetic comments arranged as matched pairs (see `label_stress_test.md`).
+- *Changed/kept:* all 10 classified cleanly under my rules, so the label set was unchanged; I added an explicit
+  "developed vs. attached evidence" clause to my annotation notes. The synthetic comments were **not** added to
+  the dataset.
+
+**2. Annotation pre-labeling (disclosed — affects data provenance).**
+- *Directed:* pre-label every collected comment as `analysis`/`hot_take`/`reaction` using the `planning.md`
+  definitions, and flag borderline cases.
+- *Produced:* a suggested label plus a `HARD:` flag for each row, recorded in the `prelabeled_by_llm`,
+  `llm_suggested_label`, and `notes` columns (all 156 rows are LLM-prelabeled).
+- *Changed/overrode:* I reviewed with focused attention on the 25 flagged borderline cases. Because I largely
+  accepted the suggestions, this dataset is best described as **LLM-labeled with human review**, not independent
+  human annotation — a limitation I disclose for any reliability claims.
+
+**3. Error-pattern analysis (after evaluation).**
+- *Directed:* find common themes in the 12 misclassified test examples.
+- *Produced:* candidate patterns — "everything → `reaction` collapse," "the argument-vs-feeling boundary was never
+  learned," and "sarcasm/short-post confusion."
+- *Changed/overrode:* I verified each against the confusion matrix and **discarded the sarcasm/length theory**
+  (long structured comments fail identically to one-liners); only the majority-collapse pattern survived
+  verification and was written into the report above.
 
 ## Reproducing
 
