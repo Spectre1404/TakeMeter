@@ -1,0 +1,157 @@
+id,text,thread_type,label,prelabeled_by_llm,llm_suggested_label,notes
+1,"Our team won the championship idk why any Knicks fan cares about this truly lmfao",discussion,reaction,true,reaction,
+2,"It's only relevant for people who spend too much time on the internet.",discussion,hot_take,true,hot_take,"HARD: dismissive quip — borderline reaction vs hot_take. Asserts a debatable stance so hot_take, but barely."
+3,"Yeah I'm not mad at this. When your job is a talking head, your job is to have takes. If she spent her time on ESPN saying everyone's a great player and we should all be grateful, she would get plenty of abuse for that.",discussion,hot_take,true,hot_take,"HARD: reasoned argument but evidence is logical/counterfactual, not verifiable basketball data — so hot_take, not analysis."
+4,"I had the same opinion as her. I bet 90% of r/nba did. it was a good take given what we saw, he just proved us wrong... #sports",discussion,reaction,true,reaction,"borderline hot_take; '90%' is decorative, mostly a casual reflection"
+5,"People fixating on this quote and 'demanding' an apology are ridiculous. Damn near every Knicks fan I know was calling for KAT to be traded as recently as January and now they want a statue. Hammon should 'demand' they apologize",discussion,hot_take,true,hot_take,"anecdotal KAT example is not verifiable evidence -> hot_take"
+6,"I should be locked up in Guantanamo bay for all the ass takes i've put in here and i ain't apologizing for none of them",discussion,reaction,true,reaction,"joke, emotional, no argument"
+7,"Fr. 99% of this sub have no idea what the fuck they're talking about. It's the conjecture and hypotheticals that makes all of this fun. I thought Lindy Waters was him lmao",discussion,reaction,true,reaction,"self-deprecating vibes, no real claim"
+8,"Damn r/nba is incredibly sensitive about this one",discussion,reaction,true,reaction,
+9,"saying 'I get paid to have opinions' is actually a flex. on this sub we do it for free",discussion,reaction,true,reaction,"joke"
+10,"She never said she was right, just that she wouldn't apologize. Sports would be extremely boring if 'experts' were right all the time. Non-outlandish takes being proven wrong is a good thing. Unpredictability in sports is a good thing.",discussion,hot_take,true,hot_take,"HARD: measured, reasoned argument but no verifiable evidence -> hot_take over analysis"
+11,"I always thought Becky was qualified to say that not just because it was a common take, but because she herself was a scrappy undersized guard who was a perennial all star but not a 1A championship guard. She of all people put in the sweat equity to understand that take.",discussion,analysis,true,analysis,"HARD: borderline. Uses a specific verifiable biographical fact (Hammon was an undersized perennial All-Star) as load-bearing support -> analysis"
+12,"My biggest issue with her original comment was that she didn't acknowledge Isiah Thomas. Small guards winning a ring as the best player on an NBA team is rare, but certainly not unprecedented. We've seen it before. I had no issue with her not believing Brunson would be good enough to be the best player on a title team back in 2023.",discussion,analysis,true,analysis,"historical comparison (Isiah Thomas precedent) is load-bearing"
+13,"Isaiah? As much as I love IT4, gonna imagine they meant Isiah.",discussion,reaction,true,reaction,"pedantic correction, no argument — closest fit is reaction"
+14,"I wouldn't care about what she said if she didn't so rudely scoff at Perkins saying the Knicks had a 1A player, then double down again and again. She was wrong the second she said it and is still wrong today. If you want to be Walmart Stephen A then be prepared for Stephen A-esque blowback.",discussion,hot_take,true,hot_take,"strong emotional opinion asserted, no verifiable evidence"
+15,"It's funny how the narrative has shifted. How many of you realistically had Brunson and the Knicks winning. Outside of Knicks fans I bet most of you agreed with her take. Now y'all flip flopping.",discussion,hot_take,true,hot_take,"accusatory assertion, decorative"
+16,"Given how few players in the NBA are that short to begin with, is there a point where there become too many exceptions to say the rule is still generally wrong?",discussion,hot_take,true,hot_take,"HARD: genuine analytical point about base rates/sample size but posed as a rhetorical question with no data -> hot_take over analysis"
+17,"i'm totally fine with this response, and she's right about not needing to apologize.",discussion,hot_take,true,hot_take,"HARD: short bare stance — borderline reaction. States a debatable position so hot_take."
+18,"A lot of revisionist history here on why Knicks fans hate Becky's take. It's not that we care, it's that this take has been constantly brought up against him after Brunson proved he's 1A in the east, especially after taking us to the ECF last year. She then widened the goal posts again this year by using a championship as a qualifier.",discussion,analysis,true,analysis,"structured argument with specific verifiable timeline (ECF last year, goalpost-shifting)"
+19,"She rightfully could have called out his stellar supporting cast, maybe one of the best starting 5 lineups (all not drafted by the Knicks, mind you). She took the high road. Good for her.",discussion,hot_take,true,hot_take,"HARD: 'all not drafted by Knicks' is a verifiable point but used decoratively; opinion-forward -> hot_take (borderline analysis)"
+20,"Loved Tiago, excited for Micah, but my Blazers really fucked up using Becky as a foil against Chauncey. She's a bad ass and a winner, and Portland would have been lucky to have her.",discussion,hot_take,true,hot_take,"opinion asserted, no evidence"
+21,"People are being way too hard on her. Colin Cowherd had Brunson ranked as the fourth best player in the 76ers v Knicks series and nobody cares lol",discussion,hot_take,true,hot_take,"whataboutism with an anecdotal example -> hot_take"
+22,"kills me that some of yall are genuinely mad over this",discussion,reaction,true,reaction,"emoji-driven emotional quip in original"
+23,"What does she think about Yao tho",discussion,reaction,true,reaction,"joke, no argument"
+24,"For comparison, no team has won a championship with a star over 7'2"". I'll believe it when I see it. From what I can tell, only one guy over 7'2"" was even a rotation player on a championship team. Wemby gotta prove us doubters wrong.",discussion,analysis,true,analysis,"specific historical/statistical claim with example -> analysis"
+25,"I think it's less about what she said, but the way she said it like 'i know for a fact Brunson is not that dude.' The way she scoffed at perk saying Brunson was that dude ticked people off the wrong way lol",discussion,hot_take,true,hot_take,"asserts an interpretation of why people are mad"
+26,"If this was a dude, the sub would be up in arms lmao",discussion,hot_take,true,hot_take,"counterfactual assertion, debatable -> hot_take (borderline reaction)"
+27,"3 examples are all outliers, maybe she was just wrong.",discussion,hot_take,true,hot_take,"short reasoned assertion engaging the argument"
+28,"To be fair this is what everyone thought for years.",discussion,hot_take,true,hot_take,"HARD: short mild assertion — borderline reaction"
+29,"Why are we making people apologize for opinions? Stupid af. Like Knicks fans care about this. Manufactured outrage.",discussion,hot_take,true,hot_take,"emotional opinion assertion"
+30,"The Heat have finally done it",news,reaction,true,reaction,
+31,"WOW NOT BOSTON",news,reaction,true,reaction,
+32,"JAYLEN BROWN YOU ARE SAFE",news,reaction,true,reaction,
+33,"Giannis for the entire Heat roster and all their draft capital, hell yeah",news,reaction,true,reaction,
+34,"For the Bucks they honestly made out crazy well with how long they waited to finally do this. The fact they got all their young players and multiple picks with Giannis being on a one year deal. And the Luka trade continues to be the biggest joke of all time lmaooooo.",news,hot_take,true,hot_take,"HARD: cites one-year-deal fact as support; borderline analysis but conclusion is assertion"
+35,"ITS FINALLY OVER",news,reaction,true,reaction,
+36,"I get that it's Giannis, but holy shit is that a lot of names and picks",news,reaction,true,reaction,
+37,"thank fuck it's over",news,reaction,true,reaction,
+38,"Miami has to have another deal lined up with a free agent. Their team is gutted.",news,hot_take,true,hot_take,"short prediction/assertion"
+39,"Jaylen Brown is SAFE",news,reaction,true,reaction,
+40,"It's about damn time.",news,reaction,true,reaction,
+41,"FINALLY ITS OVER",news,reaction,true,reaction,
+42,"PORTIS TRADED",news,reaction,true,reaction,
+43,"Bro isn't this trade completely pointless for Giannis? He leaves Milwaukee because he wants to compete for a championship but then goes to Miami who were already mid and now gutted half their roster for him? How is this situation any better than the one he's been in?",news,hot_take,true,hot_take,"HARD: reasoned skepticism via rhetorical questions, no verifiable evidence -> hot_take"
+44,"I'm very sad",news,reaction,true,reaction,
+45,"IT'S FINALLY OVER WE CAN REST NOW",news,reaction,true,reaction,
+46,"Damn can't believe Miami did it lol. Great haul but what does the heat have left?",news,reaction,true,reaction,"emotional + question, no real argument"
+47,"80 year old Pat Riley ain't fucking around no more",news,reaction,true,reaction,"hype/joke"
+48,"BANGGGGG",news,reaction,true,reaction,
+49,"so it was always gonna be them",news,reaction,true,reaction,
+50,"There it is",news,reaction,true,reaction,
+51,"The Greek Heat",news,reaction,true,reaction,"joke"
+52,"""So Jaylen, we were never seriously going to trade you. It's the lying media!"" - Boston Celtics to Jaylen Brown",news,reaction,true,reaction,"satire/joke"
+53,"Finally we can talk about something else",news,reaction,true,reaction,
+54,"Who the fuck is left on the Miami team lmao",news,reaction,true,reaction,
+55,"Mario Chalmers",news,reaction,true,reaction,"joke reply"
+56,"I think they have an athletic trainer never mind he's in the deal",news,reaction,true,reaction,"joke"
+57,"I WAS HERE",news,reaction,true,reaction,
+58,"I thought he wanted to compete for a championship? How is joining a stripped down Heat squad gonna accomplish that?",news,hot_take,true,hot_take,"HARD: skeptical argument posed as question"
+59,"Frodo, it's over!",news,reaction,true,reaction,"joke"
+60,"New season has started.",news,reaction,true,reaction,
+61,"End of an era for the Bucks.",news,reaction,true,reaction,
+62,"I'd be kind of pissed as a Heat fan ngl that's alot to give up",news,hot_take,true,hot_take,"HARD: emotional + light evaluation, borderline reaction"
+63,"The team we had wasn't doing anything anyway. Bam + Giannis with spo filling in the blanks is at least fun on paper. Herro was never moving the needle as the #1 option.",news,hot_take,true,hot_take,"HARD: qualitative roster-fit reasoning, no verifiable stats -> hot_take (borderline analysis)"
+64,"Heat fans would be pissed if they kept the team people constantly shit on Riley for running it back.",news,hot_take,true,hot_take,
+65,"Idk to me this is such a lateral trade. The team's depth is just gutted now",news,hot_take,true,hot_take,
+66,"Wow, and like that it's over. This is like if Yao Ming joined the Lakers. End of an era.",news,reaction,true,reaction,"emotional + analogy, mostly reaction"
+67,"the Yao Ming posting will continue until morale improves",news,reaction,true,reaction,"meme"
+68,"Giannis wants off the bucks because he wants to be on a winning team, so he goes to a team that won 43 games last season, and lost the play ins to the hornets?",news,analysis,true,analysis,"HARD: uses verifiable facts (43 wins, play-in loss to Hornets) as load-bearing support; borderline hot_take"
+69,"And lost half of their team lol",news,reaction,true,reaction,"quip reply"
+70,"Bucks won 32 games",news,reaction,true,reaction,"bare factual correction, no argument -> not analysis"
+71,"Huh. They got picks for the superstar",news,reaction,true,reaction,
+72,"This is a huge haul from Miami for a not super clear fit in Miami with Giannis",news,hot_take,true,hot_take,
+73,"Why not just change each team's name? Feels like they're just swapping half their rosters with this trade...",news,reaction,true,reaction,"hyperbole/joke"
+74,"PAT YOU FINALLY DID IT! YOU FINALLY FUCKED THEM PICKS BEVENIDO A MIAMI GIANNIS!",news,reaction,true,reaction,
+75,"So the Heat have 2 power forwards and no other players???? They are worse than last years bucks",news,hot_take,true,hot_take,
+76,"It is just 3 undersized centres? Bam, Giannis and Portis",news,hot_take,true,hot_take,"HARD: roster-construction observation, borderline analysis"
+77,"Don't get me wrong, the Heat team as it stands isn't great but they are not worse than last years Bucks. Bam and Spo alone makes them better. The Bucks already had literally no one and a terrorist coach to boot.",news,hot_take,true,hot_take,"HARD: argued comparison but no hard stats -> hot_take"
+78,"Just need Bam to average 83/game and they'll be fine.",news,reaction,true,reaction,"joke"
+79,"Giannis, Bam, Powell, Wiggins, Porter Jr, Mitchell. Still have jovic to trade into some win now depth. easily better than what miami had, easily better than what bucks were fielding",news,hot_take,true,hot_take,"HARD: enumerates roster as support but conclusion is assertive judgement; borderline analysis"
+80,"Davion Norm Wiggins GA Bam is not worse than last year Bucks. Including Spo. Depth is certainly going to be a challenge but that's a pretty solid 5.",news,hot_take,true,hot_take,"HARD: roster reasoning, borderline analysis"
+81,"Yeah because having an actual all star guard and one of the best defensive centers in the league is worse than fucking Kyle Kuzma and Myles Turner lol",news,hot_take,true,hot_take,"sarcastic comparison, names decorative"
+82,"Everyone get in here!!!",news,reaction,true,reaction,
+83,"What the fuck",news,reaction,true,reaction,
+84,"Might as well have stayed with Bucks. That Heat roster is doo doo",news,hot_take,true,hot_take,
+85,"Okay I will not lie, this looks pretty lame on paper. Sure, Giannis and Bam together is legit scary when it comes to defense but they're only going to get older. On top of that...seriously, who are they going to put around them? Who is even left on Miami!?",news,hot_take,true,hot_take,"HARD: some defensive/age reasoning, borderline analysis"
+86,"Heat now upgrading to a first round exit",news,reaction,true,reaction,"snark"
+87,"Meanwhile nets don't know wtf they're doing",news,reaction,true,reaction,"tangent quip"
+88,"Holy shit Miami finally got one lol",news,reaction,true,reaction,
+89,"yeah they never land star players lol",news,reaction,true,reaction,"sarcasm"
+90,"I feel like the bucks got better and heat will regret this trade",news,hot_take,true,hot_take,"prediction/opinion"
+91,"It's sad that he's officially gone, but the writing was on the wall and we really needed some kind of reset. We may not be contenders for a while but I think we'll be at least decent.",news,hot_take,true,hot_take,"HARD: emotional fan reflection + opinion, borderline reaction"
+92,"same. Feel like this trade happened 2-3 years too late",news,hot_take,true,hot_take,
+93,"ITS DONE",news,reaction,true,reaction,
+94,"Miami bout to FREAK out",news,reaction,true,reaction,
+95,"So it's going to be Bam and Giannis bully ball and no shooting?",news,hot_take,true,hot_take,"HARD: spacing/fit observation as question, borderline analysis"
+96,"Bro there nothing left of the heat dude",news,reaction,true,reaction,
+97,"And they keep Davion Mitchell that old geezer Pat Riley finally did it",news,reaction,true,reaction,"joke"
+98,"That's a good haul for Milwaukee",news,hot_take,true,hot_take,"short evaluative stance"
+99,"Why is everyone freaking out about Antetokounmpo being traded? Milwaukee still has two of them?",news,reaction,true,reaction,"joke (Giannis's brothers)"
+100,"Miami gave away too much imo",news,hot_take,true,hot_take,
+101,"Heat lost the trade by a lot",news,hot_take,true,hot_take,
+102,"The Celtics made Brown feel unwelcome just in time for no reason lol",news,hot_take,true,hot_take,
+103,"Bucks with the fleece job they're gonna be really good in a couple years",news,hot_take,true,hot_take,"prediction"
+104,"Heat about to be ass in like 2 years lol",news,hot_take,true,hot_take,"borderline reaction (snark prediction)"
+105,"The Jimmy Butler arc begins",news,reaction,true,reaction,"joke"
+106,"This is an awful trade for Miami right? Obviously I'm a dumbass and not Riley or Spo but that is a gross starting 5 for a contender",news,hot_take,true,hot_take,
+107,"Giannis said ""I want to go somewhere I can win"" and by win, he meant ""have no income tax and nice weather"" because he's possibly in a worse situation",news,hot_take,true,hot_take,"sarcastic opinion"
+108,"ITS OVER HOLY FUCK!",news,reaction,true,reaction,
+109,"ITS OVER",news,reaction,true,reaction,
+110,"FINALLLLLYYYY",news,reaction,true,reaction,
+111,"And the Heat still won't move the end of season result needle",news,hot_take,true,hot_take,
+112,"That is one mid Heat team. What are they gonna do now?",news,hot_take,true,hot_take,
+113,"I barely watched the heat last season. Are they good with Giannis now? It's who? Bam and Giannis? and Andrew Wiggins lol?",news,reaction,true,reaction,"casual question/quip"
+114,"Lol and Miami will still be in the play in lol",news,reaction,true,reaction,"snark prediction"
+115,"Negative depth now. Giannis, Bam, and Norm is huge though!",news,hot_take,true,hot_take,
+116,"Giannis brothers are going to have to play now",news,reaction,true,reaction,"joke"
+117,"I will be the first person to say I hate this",news,reaction,true,reaction,
+118,"Call me crazy... but Heat should NOT be happy. They got absolutely fleeced here. Giannis is on the decline and they just paid their entire future for him. For .... 1 guaranteed year? lmao",news,hot_take,true,hot_take,"HARD: argued, but 'on the decline' unsupported; 1-yr fact as support -> hot_take"
+119,"Giannis leaving a depleted team to go to a now depleted team. The fuck lol",news,reaction,true,reaction,"observation + emotion"
+120,"Thank God. Now everyone can STFU about it.",news,reaction,true,reaction,
+121,"Nah he is so stupid for going to Miami instead of Boston",news,hot_take,true,hot_take,
+122,"Jesus the Heat got fleeced lmao. My tinfoil theory is Boston never seriously intended to offer Brown + picks to the Bucks, only wanted to do so to bait Riley to pull the trigger at a higher cost. And Riley being the petty mf he is, did so.",news,hot_take,true,hot_take,"developed speculation, no evidence -> hot_take"
+123,"This makes zero sense. Unless, Miami is going to try to make additional moves but all they have is free agency since they just gave all their capital to the Bucks.",news,hot_take,true,hot_take,"HARD: cap reasoning, borderline analysis"
+124,"They finally included Tyler Herro in a trade for a star. They actually did it",news,reaction,true,reaction,"references the Herro trade meme"
+125,"I am an NBA casual. Can someone explain to me why Giannis wants to be out of Milwaukee? He could've been an all time legend and had his number retired",news,reaction,true,reaction,"genuine question, no take"
+126,"He's still going to have his jersey retired and will always be a bucks legend.",news,reaction,true,reaction,
+127,"he will have his number retired anyway and Giannis being in milwaukee is just an albatross on their neck. it'd be similar to curry's last 4 years with the Warriors but the difference is GSW seem happy to let Steph play as long as he wants. Giannis is too good that the team can't tank with him and improve enough to go on a championship push, and too expensive that they can't make moves otherwise",news,analysis,true,analysis,"historical comparison (Curry/Warriors) + structured cap/tanking reasoning"
+128,"So Giannis is still playing for a shitty team?",news,reaction,true,reaction,"snark question"
+129,"Yes, but now he has Bam who gets rebounds instead of Turner who doesn't.",news,hot_take,true,hot_take,"HARD: Bam vs Turner rebounding point, borderline analysis"
+130,"Lol the heat absolutely got robbed and crippled their franchise for at least 5 years. Absolutely hilarious",news,hot_take,true,hot_take,
+131,"Trade rumor Tyler Herro could only be stopped by an even greater force: Trade rumor Giannis",news,reaction,true,reaction,"joke"
+132,"Bucks 100% won this whaaat",news,hot_take,true,hot_take,
+133,"Nah miami just ruined their entire future lmaooo",news,hot_take,true,hot_take,
+134,"Giannis is gonna have fun in Miami",news,reaction,true,reaction,
+135,"I want Giannis jersey in the vice colours lol",news,reaction,true,reaction,
+136,"they moved nowhere",news,reaction,true,reaction,
+137,"I think Giannis is still elite when he's healthy. Unfortunately, the health of Giannis is a real issue and will be the ultimate factor into how this trade will look. A second issue is whether the Heat are adequately built around a healthy Giannis. The lack of playmaking and floor-spacing on their roster is going to be a big question. The Bucks got a good mix of young players and draft capital for a guy that people knew wanted out. They're in a good spot to avoid a full rebuild and go for a re-tool.",news,analysis,true,analysis,"structured multi-point analysis: health, roster fit, tactical (playmaking/spacing), Bucks retool"
+138,"Sold our entire future and team to not even be a top 3 team in the east. Nikola Jovic gonna be playing serious playoff minutes like bruh",news,hot_take,true,hot_take,
+139,"This trade makes both teams worse.",news,hot_take,true,hot_take,
+140,"I anticipate 2 years of 2nd round/ECF exits for Miami with some inevitable Giannis injuries followed by another 4-5 years of being mid. See you guys in 2035 lol",news,hot_take,true,hot_take,"prediction"
+141,"wait, it actually happened....?? No more Giannis rumors?? WE ARE FREE!!!",news,reaction,true,reaction,
+142,"Luka got traded for less",news,hot_take,true,hot_take,"comparative claim, borderline reaction"
+143,"Putting a lot of faith in Heat ""culture"" to keep Giannis healthy for the first time in years, but I admire Pat pushing all the chips in to be a 4th seed with no depth, picks, or cap space",news,hot_take,true,hot_take,"HARD: sarcastic evaluation with reasoning"
+144,"The state of Wisconsin has already commissioned a statue of Tyler Herro",news,reaction,true,reaction,"joke"
+145,"They gonna be ass",news,reaction,true,reaction,
+146,"Hows Jaylen Brown feeling",news,reaction,true,reaction,
+147,"Seems like he's in the same position in Miami, no?",news,reaction,true,reaction,"short skeptical quip"
+148,"I don't see how his situation is any better in Miami.",news,hot_take,true,hot_take,"opinion stance"
+149,"He saw wemby was on him, he threw a super high arc shot and just hoped his team could rebound for second chance. If wemby was in the paint they have almost no chance at a second chance play.",gamethread,analysis,true,analysis,"tactical explanation of the play mechanics (arc, second-chance, Wemby positioning)"
+150,"I think Brunson knew he wasnt getting a good shot double teamed and wanted to give his team a chance to rebound. If he waited longer he still would have a contested three, but no shot at a rebound.",gamethread,analysis,true,analysis,"tactical reasoning about shot timing vs rebound chance"
+151,"Deliberate play to get wemby out of the paint, and take a shot gambling to crash the board, and they did. Knicks have been making these comebacks off second chances time and again.",gamethread,analysis,true,analysis,"tactical + pattern observation (pull Wemby out, crash boards, repeated 2nd-chance comebacks)"
+152,"It was a plan I think. OG wasn't guarded on the inbound so he was free to the rim.",gamethread,analysis,true,analysis,"HARD: short but a real load-bearing tactical observation (unguarded inbounder) -> analysis, borderline hot_take"
+153,"Someone explain to me why the fuck Wemby wasn't in the paint? He's 7'5 and the coach orders him to guard a guard on the perimeter? Not a coach or pro by any means but even I know that's stupid.",gamethread,hot_take,true,hot_take,"HARD: real tactical critique (Wemby on perimeter) but framed as a frustrated rant/question -> hot_take"
+154,"If the Knicks win, I have him as the Finals MVP. The guy has made numerous clutch shots this series that kept the Knicks in the game. The Spurs deserved the loss tonight with how management was handled, along with bad ball movement and just weird WTF moments from Fox.",gamethread,hot_take,true,hot_take,"HARD: cites ball movement/coaching as reasons (borderline analysis) but mostly evaluative assertion -> hot_take"
+155,"They needed to foul and they fucked it up and why the hell is your 7 footer guarding at the half court lmfao",gamethread,hot_take,true,hot_take,"HARD: tactical critique (should have fouled, big at half court) as a rant -> hot_take"
+156,"This is his Ray Allen 3 pointer. This shot will be on every best of the decade list, every top playoffs shots. He was already loved in Toronto and New York. Now he's a legend.",gamethread,hot_take,true,hot_take,"bold claim with decorative historical comparison (Ray Allen) -> hot_take"
